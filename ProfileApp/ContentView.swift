@@ -51,6 +51,45 @@ struct ContentView: View {
                 }
                 Spacer()
                 
+                VStack(alignment: .center, spacing: 30){
+                    RoundedRectangle(cornerRadius: 120)
+                        .frame(width: 200, height: 50, alignment: .center)
+                        .foregroundColor(.white)
+                        .shadow(color: .pink, radius: 8, y:8)
+                        .overlay(Text("Follw")
+                            .fontWeight(.bold)
+                            .foregroundColor(.pink)
+                            .font(.system(size: 30))
+                                 )
+                    
+                    HStack(alignment: .center, spacing: 50){
+                        VStack{
+                            Text("2224")
+                                .font(.title)
+                                .foregroundColor(.pink)
+                            Text("Apprecations")
+                                .font(.caption)
+                                .foregroundColor(.gray)
+                        }
+                        VStack{
+                            Text("2224")
+                                .font(.title)
+                                .foregroundColor(.pink)
+                            Text("Apprecations")
+                                .font(.caption)
+                                .foregroundColor(.gray)
+                        }
+                        VStack{
+                            Text("2224")
+                                .font(.title)
+                                .foregroundColor(.pink)
+                            Text("Apprecations")
+                                .font(.caption)
+                                .foregroundColor(.gray)
+                        }
+                    }
+                }
+                
             }
         }
      
