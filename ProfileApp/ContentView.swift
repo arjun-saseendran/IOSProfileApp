@@ -14,22 +14,23 @@ struct ContentView: View {
                 .resizable()
                 .edgesIgnoringSafeArea(.all)
             VStack(alignment: .center) {
+                Spacer()
                 VStack(alignment: .center, spacing: 20){
                     Image("myImage")
                         .resizable()
                         .aspectRatio(contentMode: .fit)
                         .frame(width: 180, height: 180,
-                    alignment: .top)
+                               alignment: .top)
                         .clipShape(Circle())
                         .shadow(color: .pink, radius: 5, x: 5, y: 5)
-                    Text("Your Name")
+                    Text("Maria")
                         .font(.system(size: 30))
                         .fontWeight(.bold)
                         .foregroundColor(.white)
                         .font(.system(.largeTitle))
                         .shadow(radius: 5)
                     Text("iOS | Frontend Developer")
-                        .foregroundColor(.gray)
+                        .foregroundColor(.white)
                         .font(.body)
                     HStack(spacing: 40){
                         Image(systemName: "heart.circle")
@@ -60,9 +61,9 @@ struct ContentView: View {
                             .fontWeight(.bold)
                             .foregroundColor(.pink)
                             .font(.system(size: 30))
-                                 )
+                        )
                     
-                    HStack(alignment: .center, spacing: 50){
+                    HStack(alignment: .center, spacing: 60){
                         VStack{
                             Text("2224")
                                 .font(.title)
@@ -88,11 +89,20 @@ struct ContentView: View {
                                 .foregroundColor(.gray)
                         }
                     }
+                    Text("About you")
+                        .font(.system(size: 40))
+                    Text("I'm an iOS fullstack developer. Welcome to the series for iOS project. Let's dive deep and creae some more excitiong project. ")
+                        .font(.system(.body))
+                        .foregroundColor(.black)
+                        .multilineTextAlignment(.center)
+                        .lineLimit(4)
+                        .opacity(0.7)
+                    
                 }
                 
-            }
+            }.padding()
         }
-     
+        
     }
 }
 
